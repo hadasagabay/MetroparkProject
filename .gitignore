@@ -1,0 +1,15 @@
+# Build folders
+bin/
+obj/
+
+# Visual Studio specific
+.vs/
+*.user
+*.suo
+*.cache
+
+# Rider IDE
+.idea/
+
+# Files with secrets or local settings
+appsettings.Development.json
